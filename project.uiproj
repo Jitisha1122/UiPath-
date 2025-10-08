@@ -1,0 +1,6 @@
+{
+  "Name": "Bot1",
+  "ProjectType": "Process",
+  "Description": "Use message box to display hello world and pulish it",
+  "MainFile": "Main.xaml"
+}
